@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:soapui-project xmlns:con="http://eviware.com/soapui/config" name="ACS-Project" resourceRoot="" soapui-version="5.7.0">
+  <con:settings/>
+  <con:interface xsi:type="con:RestService" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="ACS-Rest" wadlVersion="">
+    <con:resources>
+      <con:resource name="Items" path="/api/items">
+        <con:method name="getItems" method="GET">
+          <con:request name="getItems-DEV">
+            <con:endpoint>http://localhost:8080</con:endpoint>
+            <con:request/>
+          </con:request>
+        </con:method>
+      </con:resource>
+    </con:resources>
+  </con:interface>
+  <con:loadTest name="BasicLoad">
+    <con:threadCount>10</con:threadCount>
+    <con:limitType>TIME</con:limitType>
+    <con:limit>60000</con:limit>
+  </con:loadTest>
+</con:soapui-project>
